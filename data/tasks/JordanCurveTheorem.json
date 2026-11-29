@@ -1,0 +1,29 @@
+{
+  "slug": "JordanCurveTheorem",
+  "issue": "TuriMath/jordan-curve-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, \"Jordan curve theorem\", lead paragraph and \"Definitions and the statement of the Jordan theorem\" (copied 2026-11-29)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 2, "equiv": 2, "prove": 1},
+  "mathlib_lemmas": [
+    "IsCoveringMapOn.existsUnique_continuousMap_lifts",
+    "Complex.isCoveringMapOn_exp",
+    "Complex.exp_eq_exp_iff_exists_int",
+    "intermediate_value_Icc",
+    "Real.cos_neg_of_pi_div_two_lt_of_lt",
+    "ContinuousMap.exists_restrict_eq_forall_mem_of_closed",
+    "Continuous.homeoOfEquivCompactToT2",
+    "Continuous.piecewise",
+    "isConnected_sphere",
+    "IsOpen.connectedComponentIn",
+    "IsOpen.isConnected_iff_isPathConnected",
+    "IsPreconnected.subset_or_subset",
+    "IsCompact.exists_isMaxOn",
+    "IsClosed.csInf_mem"
+  ],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proved in C, then moved to B's R x R and through the locked equiv (main := equiv.2 statementB). Route: (1) continuous logs on R^n via covering-space lifting through exp, giving no_retraction (no map of the plane missing z0 is the identity on a circle around z0); (2) crossing lemma in a rectangle (2-D Poincare-Miranda) via a continuous argument on the square, trapped in quarter-turn bands on each edge; (3) an arc does not separate the plane (Tietze retraction + no_retraction); (4) Maehara's 1984 argument with the crossing lemma in place of Brouwer: normalise diametral points to -1, 1, find a point between the two arcs on the imaginary axis that is not in the outer component (first exit from the strip |Re|<1), and rule out a third component with a top-to-bottom barrier; (5) every component has the whole curve as frontier (via (3)). About 1450 lines in Theorems/JordanCurveTheorem/Proof/. Nothing failed outright; most time went on Lean plumbing (set-abbreviation rewrites, JoinedIn concatenation). Mathlib has no Brouwer fixed point theorem; covering-space lifting (Topology/Homotopy/Lifting.lean) made the winding-number arguments short."
+}
