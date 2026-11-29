@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+7599a565eb49c81c1dc39b46751cdff9393a2e5e601f7a8d6ea7d7892c10fc30  Theorems/JordanCurveTheorem/A.lean
+8354c0fc5aef0f18267280cfd30dccf94acba95af44a046c7395abe0fc6b830e  Theorems/JordanCurveTheorem/B.lean
+fda3bce65ca6bc331f91bd99a3b5cd5da23e5db9417e98c8031d3a9e69aca24e  Theorems/JordanCurveTheorem/Equiv.lean
